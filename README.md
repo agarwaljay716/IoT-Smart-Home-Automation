@@ -1,5 +1,7 @@
 # 🏠 Smart Home Automation (ESP32)
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 An ESP32-based smart home controller with a local web dashboard, OLED status display, physical push buttons, and automatic/manual control of lighting, a fan, and a water pump.
 
 🖼️ ![Smart Home Automation Project](images/Project_Image.png)
@@ -359,6 +361,6 @@ Updates every 1000 ms (if detected at address `0x3C`) showing:
 
 If OLED initialization fails, the sketch continues and logs `"OLED initialization failed"` to Serial.
 
-## 📄 License
+## License
 
-Unspecified.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
