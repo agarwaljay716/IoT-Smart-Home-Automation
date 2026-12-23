@@ -6,6 +6,9 @@
 *.map
 *.o
 
+# Editor / local machine settings
+.vscode/
+
 # Local secrets and OS files
 secrets.h
 .DS_Store
