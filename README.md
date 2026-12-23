@@ -2,6 +2,8 @@
 
 An ESP32-based smart home controller with a local web dashboard, OLED status display, physical push buttons, and automatic/manual control of lighting, a fan, and a water pump.
 
+🖼️ ![Smart Home Automation Project](images/Project_Image.png)
+
 ## ✨ Features
 
 - 🌐 **Web dashboard** served over an ESP32 WiFi access point (no internet or router required)
